@@ -7,3 +7,4 @@ Below are the FAS account names of the people who showed interest in helping to 
 - farhaan
 - trishnag
 - adimania
+- aalam
