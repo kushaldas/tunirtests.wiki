@@ -8,3 +8,4 @@ Below are the FAS account names of the people who showed interest in helping to 
 - trishnag
 - adimania
 - aalam
+- finid
