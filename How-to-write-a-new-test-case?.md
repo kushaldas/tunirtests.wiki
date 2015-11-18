@@ -20,12 +20,13 @@ If the docker package is not installed, it will say that in the output of the co
 
 So let us convert this into a Python test case.
 
-`@unittest.skipUnless(if_atomic(), "It's not an Atomic image")
-class TestDockerInstalled(unittest.TestCase):
+    @unittest.skipUnless(if_atomic(), "It's not an Atomic image")
+    class TestDockerInstalled(unittest.TestCase):
+    
+        def test_run(self):
+            out, err, eid = system('rpm -q docker')
+            out = out.decode('utf-8')
+            self.assertFalse('not installed' in out, out)`
 
-    def test_run(self):
-        out, err, eid = system('rpm -q docker')
-        out = out.decode('utf-8')
-        self.assertFalse('not installed' in out, out)
-`
+
 As you can see, we are converting back the out to a string from bytes using decode method. There are many such test example in the atomictests or nongatingtests file. If you need any help, feel free to ping trishna_g, fhackdroid or kushal on #fedora-cloud channel.
