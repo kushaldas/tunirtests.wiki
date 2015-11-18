@@ -56,4 +56,5 @@ If a command returns non zero exit code, you can mark it with `@@ ` in the begin
     Passed:2
     Failed:0
 
+The [home page](https://github.com/kushaldas/tunirtests/wiki/Home) contains the currently activated tests in autocloud. 
  
