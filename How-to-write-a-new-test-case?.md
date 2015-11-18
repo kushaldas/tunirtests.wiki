@@ -7,3 +7,25 @@ While we do manual testing of some project, we generally run some command, and c
 `from .testutils import system, if_atomic`
 
 The system function can execute a terminal command, it returns the output, any error message, and the exit code of the command given. We use *if_atomic* to function to skip or run tests particularly for an Atomic image.
+
+## Anatomy of a test case
+
+Say we have to check if *docker* rpm is installed in the Atomic image. We can do it manually using rpm command in the following way.
+
+`rpm -q docker`
+
+If the docker package is not installed, it will say that in the output of the command.
+
+`package docker is not installed`
+
+So let us convert this into a Python test case.
+
+`@unittest.skipUnless(if_atomic(), "It's not an Atomic image")
+class TestDockerInstalled(unittest.TestCase):
+
+    def test_run(self):
+        out, err, eid = system('rpm -q docker')
+        out = out.decode('utf-8')
+        self.assertFalse('not installed' in out, out)
+`
+As you can see, we are converting back the out to a string from bytes using decode method. There are many such test example in the atomictests or nongatingtests file. If you need any help, feel free to ping trishna_g, fhackdroid or kushal on #fedora-cloud channel.
