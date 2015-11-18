@@ -33,6 +33,8 @@ As you can see, we are converting back the out to a string from bytes using deco
 
 ## How to execute the tests?
 
+Remember to use [Tunir](https://tunir.rtfd.org) version 0.12 or later, you can get them in Fedora updates-testing repo.
+
 In the git repo we have a *localrunner.sh* which creates a tarball of the tests, and runs a webserver at port 8000 using Python SimpleHTTPServer module.
 So run it from one terminal. You can stop the server by pressing Ctrl + C.
 In tunir a job is defined inside jobname.txt, you can see an example in *fedora.txt* file. 
