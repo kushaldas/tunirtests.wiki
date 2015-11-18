@@ -29,7 +29,7 @@ So let us convert this into a Python test case.
             self.assertFalse('not installed' in out, out)`
 
 
-As you can see, we are converting back the out to a string from bytes using decode method. There are many such test example in the atomictests or nongatingtests file. If you need any help, feel free to ping trishna_g, fhackdroid or kushal on #fedora-cloud channel.
+As you can see, we are converting back the out to a string from bytes using decode method. There are many such test example in the atomictests or nongatingtests file. If you need any help, feel free to ping trishnag, fhackdroid or kushal on #fedora-cloud channel.
 
 ## How to execute the tests?
 
