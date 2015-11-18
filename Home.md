@@ -9,3 +9,23 @@ Below are the FAS account names of the people who showed interest in helping to 
 - adimania
 - aalam
 - finid
+
+## Currently activated tests
+
+You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansible.git/tree/roles/autocloud/backend/files/fedora.txt) if you want.
+
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtests -v
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestBzip2 -v
+    sudo python3 -m unittest tunirtests.cloudtests -v
+    sudo systemctl stop crond.service
+    @@ sudo systemctl disable crond.service
+    @@ sudo reboot
+    SLEEP 30
+    sudo python3 -m unittest tunirtests.cloudservice.TestServiceManipulation -v
+    @@ sudo reboot
+    SLEEP 30
+    sudo python3 -m unittest tunirtests.cloudservice.TestServiceAfter -v
+    sudo python3 -m unittest tunirtests.atomictests.TestDockerInstalled -v
+    sudo python3 -m unittest tunirtests.atomictests.TestDockerStorageSetup -v
+    sudo python3 -m unittest tunirtests.atomictests.TestAtomicFirstBootRun -v
+    sudo python3 -m unittest tunirtests.atomictests.TestAtomicCommand -v
