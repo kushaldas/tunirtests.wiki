@@ -17,3 +17,8 @@ If you do not see any direct test failure, the look for the output lines just ab
 `Job status: False`
 
 There you may find that there is a SSH exception, or connection refused etc. This means after following the commands in the sequence they ran, the instance failed on the SSH connection in the next command. 
+
+## Official Fedora tests from QA team
+
+[This link](https://fedoraproject.org/wiki/Test_Results:Current_Cloud_Test) contains the official tests from the Fedora QA team, if you are running them, feel free to update the wiki (after you login) with the results.
+
