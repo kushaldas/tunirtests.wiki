@@ -9,6 +9,7 @@ Below are the [FAS account](https://admin.fedoraproject.org/accounts) names of t
 - adimania
 - aalam
 - finid
+- d1ndra
 
 ## Currently activated tests
 
