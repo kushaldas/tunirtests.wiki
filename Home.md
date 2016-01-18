@@ -17,6 +17,11 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
 
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtests -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestBzip2 -v
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestsCpio -v
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestDiffutills -v
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestfile -v
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestcurl -v
+    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestaudit -v
     sudo python3 -m unittest tunirtests.cloudtests -v
     sudo systemctl stop crond.service
     @@ sudo systemctl disable crond.service
@@ -30,3 +35,6 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
     sudo python3 -m unittest tunirtests.atomictests.TestDockerStorageSetup -v
     sudo python3 -m unittest tunirtests.atomictests.TestAtomicFirstBootRun -v
     sudo python3 -m unittest tunirtests.atomictests.TestAtomicCommand -v
+    sudo python3 -m unittest tunirtests.atomictests.TestAtomicDockerImage -v
+    sudo python3 -m unittest tunirtests.atomictests.TestRootMount -v
+    sudo python3 -m unittest tunirtests.atomictests.Testreadonlymount -v
