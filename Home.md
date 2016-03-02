@@ -19,15 +19,17 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestBzip2 -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestsCpio -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestDiffutills -v
-    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestfile -v
-    ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestcurl -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestaudit -v
-    sudo python3 -m unittest tunirtests.cloudtests -v
+    sudo python3 -m unittest tunirtests.cloudtests.TestBase -v
+    sudo python3 -m unittest tunirtests.cloudtests.TestCloudtmp -v
+    sudo python3 -m unittest tunirtests.cloudtests.Testtmpmount -v
+    sudo python3 -m unittest tunirtests.cloudtests.Testnetname -v
     sudo systemctl stop crond.service
     @@ sudo systemctl disable crond.service
     @@ sudo reboot
     SLEEP 30
     sudo python3 -m unittest tunirtests.cloudservice.TestServiceManipulation -v
+    sudo python3 -m unittest tunirtests.cloudtests.TestJournalWritten -v
     @@ sudo reboot
     SLEEP 30
     sudo python3 -m unittest tunirtests.cloudservice.TestServiceAfter -v
@@ -38,3 +40,4 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
     sudo python3 -m unittest tunirtests.atomictests.TestAtomicDockerImage -v
     sudo python3 -m unittest tunirtests.atomictests.TestRootMount -v
     sudo python3 -m unittest tunirtests.atomictests.Testreadonlymount -v
+    sudo python3 -m unittest tunirtests.atomictests.TestDockerDaemon -v
