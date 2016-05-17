@@ -10,7 +10,7 @@ Below are the [FAS account](https://admin.fedoraproject.org/accounts) names of t
 - aalam
 - finid
 - d1ndra
-
+- buvaneshkumar
 ## Currently activated tests
 
 You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansible.git/tree/roles/autocloud/backend/files/fedora.txt) if you want.
