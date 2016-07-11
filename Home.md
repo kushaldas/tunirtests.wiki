@@ -11,6 +11,7 @@ Below are the [FAS account](https://admin.fedoraproject.org/accounts) names of t
 - finid
 - d1ndra
 - buvaneshkumar
+- rahulbajaj
 
 ## Currently activated tests
 
