@@ -23,16 +23,21 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestsCpio -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestDiffutills -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestaudit -v
+    ## sudo python3 -m unittest tunirtests.selinux.TestSELinux -v
+    ## sudo python3 -m unittest tunirtests.sshkeygentest.sshkeygenTest -v
+    ## sudo python3 -m unittest tunirtests.testumountroot.TestUmountRoot -v
     sudo python3 -m unittest tunirtests.cloudtests.TestBase -v
     sudo python3 -m unittest tunirtests.cloudtests.TestCloudtmp -v
     sudo python3 -m unittest tunirtests.cloudtests.Testtmpmount -v
     sudo python3 -m unittest tunirtests.cloudtests.Testnetname -v
+    python3 -m unittest tunirtests.cloudtests.TestJournalWritten -v
     sudo systemctl stop crond.service
     @@ sudo systemctl disable crond.service
     @@ sudo reboot
     SLEEP 30
+    ## sudo python3 -m unittest tunirtests.testreboot.TestReboot -v
     sudo python3 -m unittest tunirtests.cloudservice.TestServiceManipulation -v
-    sudo python3 -m unittest tunirtests.cloudtests.TestJournalWritten -v
+    python3 -m unittest tunirtests.cloudtests.TestJournalWrittenAfterReboot -v
     @@ sudo reboot
     SLEEP 30
     sudo python3 -m unittest tunirtests.cloudservice.TestServiceAfter -v
