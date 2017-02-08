@@ -18,6 +18,8 @@ Below are the [FAS account](https://admin.fedoraproject.org/accounts) names of t
 
 You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansible.git/tree/roles/autocloud/backend/files/fedora.txt) if you want.
 
+    curl -O http://infrastructure.fedoraproject.org/infra/autocloud/tunirtests.tar.gz
+    tar -xzvf tunirtests.tar.gz
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtests -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestBzip2 -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestsCpio -v
