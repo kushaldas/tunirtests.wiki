@@ -20,6 +20,7 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
 
     curl -O http://infrastructure.fedoraproject.org/infra/autocloud/tunirtests.tar.gz
     tar -xzvf tunirtests.tar.gz
+    sudo python3 -m unittest tunirtests.cloudservice.TestAtomic01Status -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtests -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestBzip2 -v
     ## sudo python3 -m unittest tunirtests.nongatingtests.TunirNonGatingtestsCpio -v
@@ -36,12 +37,12 @@ You can view the [fedora.txt](https://infrastructure.fedoraproject.org/cgit/ansi
     sudo systemctl stop crond.service
     @@ sudo systemctl disable crond.service
     @@ sudo reboot
-    SLEEP 30
+    POLL
     ## sudo python3 -m unittest tunirtests.testreboot.TestReboot -v
     sudo python3 -m unittest tunirtests.cloudservice.TestServiceManipulation -v
     python3 -m unittest tunirtests.cloudtests.TestJournalWrittenAfterReboot -v
     @@ sudo reboot
-    SLEEP 30
+    POLL
     sudo python3 -m unittest tunirtests.cloudservice.TestServiceAfter -v
     sudo python3 -m unittest tunirtests.atomictests.TestDockerInstalled -v
     sudo python3 -m unittest tunirtests.atomictests.TestDockerStorageSetup -v
